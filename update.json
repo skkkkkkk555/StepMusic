@@ -1,7 +1,7 @@
 {
-  "version": "7.18",
-  "versionCode": 79,
-  "sha256": "c4c0cf865f601753b0805789c0c5fbe224a8af6f38dbb4c1382d7289088ae761",
+  "version": "7.19",
+  "versionCode": 80,
+  "sha256": "a5bd0e98c7bc9c88b782d681e38638b7608514bb1100ab8c967fcbaa041fdfdc",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798253396
+  "issuedAt": 1798254709
 }
