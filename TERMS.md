@@ -12,9 +12,11 @@
 
 本アプリは現状のまま（"as is"）提供されます。開発者は、本アプリが正常に動作すること、特定の目的に適合すること、エラーや不具合がないこと、その他いかなる事項についても保証しません。
 
-### 2. 自己責任
+### 2. 自己責任・データの破損・消失
 
 本アプリの利用は、利用者自身の責任において行ってください。本アプリの利用により生じた損害（端末やデータに関する損害を含みます）について、開発者は責任を負いません。
+
+本アプリの利用により、利用者のデータ（音楽ファイル、設定、その他のデータを含みます）が破損または消失した場合でも、開発者は一切責任を負いません。大切なデータは、利用者自身でバックアップしてください。
 
 ### 3. コンテンツの権利
 
@@ -48,9 +50,11 @@ These Terms set out the conditions for using StepMusic (the "App"). By using the
 
 The App is provided "as is". The developer makes no warranty that the App will work correctly, be fit for any particular purpose, be free of errors or defects, or regarding any other matter.
 
-### 2. Use at Your Own Risk
+### 2. Use at Your Own Risk — Data Corruption or Loss
 
 You use the App at your own risk. The developer is not liable for any damage arising from your use of the App, including damage to your device or data.
+
+Even if your data (including music files, settings, and any other data) is corrupted or lost through your use of the App, the developer accepts no liability whatsoever. Please back up any important data yourself.
 
 ### 3. Rights to Content
 
