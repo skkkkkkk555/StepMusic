@@ -145,3 +145,12 @@ StepMusic/
 ```
 
 The app itself (the `.apk` file) is not stored in this repository. Please download it from the [Releases page](https://github.com/skkkkkkk555/StepMusic/releases).
+
+---
+
+## 利用規約 / Terms of Use
+
+本アプリを利用する前に、[利用規約（TERMS.md）](TERMS.md) をお読みください。
+
+Before using this app, please read the [Terms of Use (TERMS.md)](TERMS.md).
+
