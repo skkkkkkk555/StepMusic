@@ -1,10 +1,10 @@
 {
-  "version": "7.103",
-  "versionCode": 164,
-  "sha256": "e28de93b702834d12fd751aabf863bda4d63370fa1aa7104d3916525f545dafe",
+  "version": "7.102",
+  "versionCode": 163,
+  "sha256": "ec72e4562db305cf6fedcdbf3770caa775db171b269adb03d0edae2e35685679",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798337917,
-  "file": "music-164.apk.b64",
-  "notesJa": "・パーティーは選択した曲だけを転送するようにしました。次の曲やキュー全体は送りません\n・曲を選ぶと同期中と表示し、ゲストへ転送が終わって全員そろったら再生します\n・パーティーの入口を一覧上部に置き、接続中は通常画面の上部に「パーティーモード接続中」と状態を表示します\n・パーティー画面を作り直しました（認証番号が読める表示、位置と転送・測定の計器表示）\n・ステレオ分割を追加しました（左端末は左チャンネル、右端末は右チャンネル、3台の中央は両方）\n・セキュリティー向上",
-  "notesEn": "- Party now transfers only the selected song. It does not send the next songs or the whole queue\n- Selecting a song shows syncing, transfers it to guests, and starts playback when every device is ready\n- Party entry is now at the top of the library, and the normal screen shows Party connected with its status\n- Rebuilt the Party screen (readable pairing code, position/transfer/measurement instruments)\n- Added stereo split (left device plays the left channel, right device the right channel, center of three plays both)\n- Security improvements"
+  "issuedAt": 1798337435,
+  "file": "music-163.apk.b64",
+  "notesJa": "・パーティー画面を作り直しました（認証番号が読める表示、位置と転送・測定の計器表示）\n・パーティーで別々の曲が流れる／終了しても鳴り続ける問題を直しました。全員の曲がそろうまで再生を始めません\n・ステレオ分割を追加しました（左端末は左チャンネル、右端末は右チャンネル、3台の中央は両方）\n・ジャケットの等分表示が横に伸びる問題を直しました\n・セキュリティー向上\n・公式版の確認画面で署名の値を表示しないようにしました",
+  "notesEn": "- Rebuilt the Party screen (readable pairing code, position/transfer/measurement instruments)\n- Fixed Party playing different songs on each device and music continuing after ending Party. Playback now waits until every device has the same track\n- Added stereo split (left device plays the left channel, right device the right channel, center of three plays both)\n- Fixed the split jacket being stretched sideways\n- Security improvements\n- The official-copy check no longer shows signature values"
 }
