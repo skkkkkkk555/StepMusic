@@ -1,10 +1,10 @@
 {
-  "version": "7.122",
-  "versionCode": 183,
-  "sha256": "5996860b2f3329ab2e0c5e446cc21cb2fe7889eee13f2af3f1a1f8d466f6e16c",
+  "version": "7.123",
+  "versionCode": 184,
+  "sha256": "66ffcfede8e53e0581446aedc2ff2499292b07afdc594ff792cdc8968f914817",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798350413,
-  "file": "music-183.apk.b64",
-  "notesJa": "StepMusic 7.122\n\n・MV歌詞で間奏や前奏の間、前の行を出し続けず、間奏画面に次の行と残り秒数を表示するようにしました。短い行では入場の動きを短くし、次行までに静止して読めるようにしました。\n・タイポ地図とMV歌詞で、動きのない間は描画の頻度を落とし、電池消費を抑えるようにしました。\n・パーティーの招待コードを長くし、推測や衝突をしにくくしました。表示は小さい画面でも切れない大きさにしました。\n・パーティーで違う曲の情報が交互に繰り返し届いても、端末内の曲探しを繰り返さないようにしました。\n\nダウンロード方法: 下の music.apk をダウンロードして開き、インストールしてください。すでにStepMusicを使っている場合は、アプリ内の更新確認からも更新できます。",
-  "notesEn": "StepMusic 7.122\n\n- MV lyrics now show an interlude screen with the next line and seconds remaining during intros and interludes, instead of keeping the previous line on screen. Short lines get a shorter entrance so they settle and stay readable before the next line.\n- Typo Map and MV lyrics draw less often while nothing is moving, reducing battery use.\n- Party invite codes are longer and harder to guess or collide, sized to fit small screens.\n- Repeated alternating Party song info no longer repeats the on-device song search.\n\nHow to download: download music.apk below and open it to install. If you already use StepMusic, you can also update from the in-app update check."
+  "issuedAt": 1798352469,
+  "file": "music-184.apk.b64",
+  "notesJa": "StepMusic 7.123\n\n・7.122で起動直後に繰り返し停止する不具合を修正しました。データ消去は不要です。\n\nダウンロード方法: 下の music.apk をダウンロードして開き、インストールしてください。すでにStepMusicを使っている場合は、アプリ内の更新確認からも更新できます。",
+  "notesEn": "StepMusic 7.123\n\n- Fixed a crash on launch introduced in 7.122. No data clearing needed.\n\nHow to download: download music.apk below and open it to install. If you already use StepMusic, you can also update from the in-app update check."
 }
