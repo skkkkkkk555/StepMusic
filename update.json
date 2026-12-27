@@ -1,9 +1,10 @@
 {
-  "version": "7.99",
-  "versionCode": 160,
-  "sha256": "d30b816017735a0c0fe11e37f6b9cdac00127ffa3692d81a380df81d91afc3f8",
+  "version": "7.100",
+  "versionCode": 161,
+  "sha256": "8138b18aac5a80e1674dba840fd13d843b98c0c5b18e19ee25968c9c5aad4c58",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798336460,
-  "notesJa": "・アプリ内更新画面で更新内容を見られるようにしました\n・パーティー機能（2〜3台で同時再生）を追加しました\n・下バーのぼかしを直しました\n・起動時に自動でアップデートを確認し、知らせるようにしました",
-  "notesEn": "- Release notes are now shown on the in-app update screen\n- Added Party mode (play in sync on 2-3 devices)\n- Fixed the blur behind the bottom bar\n- The app now checks for updates at launch and lets you know"
+  "issuedAt": 1798336693,
+  "file": "music-161.apk.b64",
+  "notesJa": "・アップデートで「ダウンロードしたファイルが一致しません」になる問題を直しました\n・海賊版・改変コピーの検知を追加しました（公式署名と一致しない場合に知らせます。再生は止めません）\n・アプリ内更新画面で更新内容を見られるようにしました\n・パーティー機能（2〜3台で同時再生）を追加しました\n・下バーのぼかしを直しました\n・起動時に自動でアップデートを確認し、知らせるようにしました",
+  "notesEn": "- Fixed updates failing with a downloaded-file mismatch\n- Added detection of pirated or modified copies (you are notified if the signature does not match the official one; playback is never blocked)\n- Release notes are now shown on the in-app update screen\n- Added Party mode (play in sync on 2-3 devices)\n- Fixed the blur behind the bottom bar\n- The app now checks for updates at launch and lets you know"
 }
