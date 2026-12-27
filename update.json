@@ -1,10 +1,10 @@
 {
-  "version": "7.119",
-  "versionCode": 180,
-  "sha256": "d42e7cdc04bc2c446b89648d9cd5352226042ff931546577b742c28a6c3b7ee2",
+  "version": "7.121",
+  "versionCode": 182,
+  "sha256": "c94ecd732317adaa2be6e47115696da9818092584d3f6a50f9fa6de3dbc46ced",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798348941,
-  "file": "music-180.apk.b64",
-  "notesJa": "StepMusic 7.119\n\n・MV歌詞モードを見本どおりの組版に作り直しました。行ごとに、白地に巨大な明朝と黒帯、黒地に傾いた緑のパネル、緑地の格子に巨大なゴシック、の3種が切り替わり、行頭で要素がずれて滑り込みます。\n・省電力モードや高温の時でも、おすすめアルバムとミックスの棚を表示するようにしました。\n・MV歌詞で操作盤が自動で消えるようにしました。\n・パーティーで相手の承認が必要な時、通常画面の表示でも番号と承認の案内が出るようにしました。\n\nダウンロード方法: 下の music.apk をダウンロードして開き、インストールしてください。すでにStepMusicを使っている場合は、アプリ内の更新確認からも更新できます。",
-  "notesEn": "StepMusic 7.119\n\n- Rebuilt MV lyrics mode as poster typography matching the sample: three layouts rotate per line — huge serif on paper with a black band, a tilted lime panel on black, and huge gothic on a lime grid — sliding in staggered at each line start.\n- Recommended album and mix shelves now appear even in power-save mode or when the device is hot.\n- MV lyrics controls now hide automatically again.\n- When a Party connection needs approval, the normal screen banner now shows the number and approval guidance.\n\nHow to download: download music.apk below and open it to install. If you already use StepMusic, you can also update from the in-app update check."
+  "issuedAt": 1798349579,
+  "file": "music-182.apk.b64",
+  "notesJa": "StepMusic 7.121\n\n・MV歌詞モードを見本どおりの組版に作り直しました。行ごとに、白地に巨大な明朝と黒帯、黒地に傾いた緑のパネル、緑地の格子に巨大なゴシック、の3種が切り替わり、行頭で要素がずれて滑り込みます。\n・省電力モードや高温の時でも、おすすめアルバムとミックスの棚を表示するようにしました。\n・MV歌詞で操作盤が自動で消えるようにしました。\n・パーティーで相手の承認が必要な時、通常画面の表示でも番号と承認の案内が出るようにしました。\n・パーティーで同じ曲の情報が繰り返し届いても、端末内の曲探しを繰り返さないようにしました。\n・省電力や高温の時は、歌詞画面でも画面を点けっぱなしにしないようにしました。\n・おすすめ棚がまだ出せない時の案内行を低くし、一覧を占有しないようにしました。棚の準備に失敗しても繰り返し試さないようにしました。\n・MV歌詞で英語の単語の間が詰まらないようにし、同じ語が重なって出ないようにしました。\n\nダウンロード方法: 下の music.apk をダウンロードして開き、インストールしてください。すでにStepMusicを使っている場合は、アプリ内の更新確認からも更新できます。",
+  "notesEn": "StepMusic 7.121\n\n- Rebuilt MV lyrics mode as poster typography matching the sample: three layouts rotate per line — huge serif on paper with a black band, a tilted lime panel on black, and huge gothic on a lime grid — sliding in staggered at each line start.\n- Recommended album and mix shelves now appear even in power-save mode or when the device is hot.\n- MV lyrics controls now hide automatically again.\n- When a Party connection needs approval, the normal screen banner now shows the number and approval guidance.\n- Repeated Party song info no longer repeats the on-device song search.\n- In power-save mode or when hot, the lyrics screen no longer keeps the display on.\n- Shelf guide rows are shorter so they no longer dominate the list, and shelf preparation no longer retries endlessly after a failure.\n- MV lyrics keep spaces between English words and no longer repeat the same word.\n\nHow to download: download music.apk below and open it to install. If you already use StepMusic, you can also update from the in-app update check."
 }
