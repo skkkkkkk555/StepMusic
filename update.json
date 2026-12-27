@@ -1,10 +1,10 @@
 {
-  "version": "7.123",
-  "versionCode": 184,
-  "sha256": "66ffcfede8e53e0581446aedc2ff2499292b07afdc594ff792cdc8968f914817",
+  "version": "7.124",
+  "versionCode": 185,
+  "sha256": "b79322b9501a9d0e41f6223cb7a41167bfcf9921ad91a4cce3522d31ef68cb89",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798352469,
-  "file": "music-184.apk.b64",
-  "notesJa": "StepMusic 7.123\n\n・7.122で起動直後に繰り返し停止する不具合を修正しました。データ消去は不要です。\n\nダウンロード方法: 下の music.apk をダウンロードして開き、インストールしてください。すでにStepMusicを使っている場合は、アプリ内の更新確認からも更新できます。",
-  "notesEn": "StepMusic 7.123\n\n- Fixed a crash on launch introduced in 7.122. No data clearing needed.\n\nHow to download: download music.apk below and open it to install. If you already use StepMusic, you can also update from the in-app update check."
+  "issuedAt": 1798361150,
+  "file": "music-185.apk.b64",
+  "notesJa": "StepMusic 7.124\n\n・おすすめ棚のカード題名が「よく聴くミッ…」のように途中で切れていたのを直しました。題名と副題はカード幅に合わせて大きさを調整し、1行で全部見えます。カード自体も少し大きくし、棚に1枚だけの時は大きく表示します。\n・ミニプレーヤーと下部バーの裏で曲の行が透けて読みにくかったのを改善しました。実ぼかしを強め、色の被せを濃くし、バー上のぼかし範囲を短くして、半分読める文字が残らないようにしました。\n・ミックス詳細を開いた最初の表示で、題名が下部バーの裏に隠れていたのを直しました。ジャケットと題名の配置を詰め、題名・曲数・説明が最初から見えます。\n・試聴プレビューを押した直後に「試聴を準備しています…」と表示するようにしました。遅い端末でも無反応に見えません。開始待ちの上限も延ばし、開始できない時は理由を表示します。\n・おすすめ棚を作っている間は「準備しています」と表示し、まだ無いように見える案内を出さないようにしました（省電力・高温中でもおすすめは出ます）。\n・設定のカテゴリ一覧で題名が途中で折り返していたのを直し、題名と説明を見やすく並べ直しました。\n・ジャケット読み込み中の場所が欠けて見えないよう、カード色で表示するようにしました。\n\nダウンロード方法: 下の music.apk をダウンロードして開き、インストールしてください。すでにStepMusicを使っている場合は、アプリ内の更新確認からも更新できます。",
+  "notesEn": "StepMusic 7.124\n\n- Fixed shelf card titles being cut off mid-word (for example \"Most Played M…\"). Titles and subtitles now shrink to fit the card on one line. Cards are slightly larger, and a shelf with a single card shows it bigger.\n- Improved readability behind the mini player and bottom bar: stronger real blur, a denser tint, and a shorter fade above the bar so half-readable rows no longer show through.\n- Fixed the mix detail title being hidden behind the bottom bar when first opened. The artwork and title layout is tighter so the title, track count, and description are visible right away.\n- Preview now shows \"Preparing preview…\" immediately after you tap it, so it never looks unresponsive on slower devices. The start timeout is longer, and failures now explain why.\n- While recommendations are being prepared, the shelf says so instead of looking empty. Recommendations still appear in power saving and high temperature.\n- Fixed settings category titles wrapping mid-word; titles and descriptions are now stacked clearly.\n- Artwork that is still loading now shows as a card-colored tile instead of looking like a missing piece.\n\nHow to download: download music.apk below and open it to install. If you already use StepMusic, you can also update from the in-app update check."
 }
