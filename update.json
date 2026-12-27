@@ -1,10 +1,10 @@
 {
-  "version": "7.100",
-  "versionCode": 161,
-  "sha256": "8138b18aac5a80e1674dba840fd13d843b98c0c5b18e19ee25968c9c5aad4c58",
+  "version": "7.101",
+  "versionCode": 162,
+  "sha256": "0b6abb49ee6d6def53fc632ccfc1d1a835edc6e2fb3db121a29aee62a662a787",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798336693,
-  "file": "music-161.apk.b64",
-  "notesJa": "・アップデートで「ダウンロードしたファイルが一致しません」になる問題を直しました\n・海賊版・改変コピーの検知を追加しました（公式署名と一致しない場合に知らせます。再生は止めません）\n・アプリ内更新画面で更新内容を見られるようにしました\n・パーティー機能（2〜3台で同時再生）を追加しました\n・下バーのぼかしを直しました\n・起動時に自動でアップデートを確認し、知らせるようにしました",
-  "notesEn": "- Fixed updates failing with a downloaded-file mismatch\n- Added detection of pirated or modified copies (you are notified if the signature does not match the official one; playback is never blocked)\n- Release notes are now shown on the in-app update screen\n- Added Party mode (play in sync on 2-3 devices)\n- Fixed the blur behind the bottom bar\n- The app now checks for updates at launch and lets you know"
+  "issuedAt": 1798337225,
+  "file": "music-162.apk.b64",
+  "notesJa": "・パーティー画面を作り直しました（認証番号が読める表示、位置と転送・測定の計器表示）\n・パーティーで別々の曲が流れる／終了しても鳴り続ける問題を直しました。全員の曲がそろうまで再生を始めません\n・ステレオ分割を追加しました（左端末は左チャンネル、右端末は右チャンネル、3台の中央は両方）\n・ジャケットの等分表示が横に伸びる問題を直しました\n・セキュリティー向上",
+  "notesEn": "- Rebuilt the Party screen (readable pairing code, position/transfer/measurement instruments)\n- Fixed Party playing different songs on each device and music continuing after ending Party. Playback now waits until every device has the same track\n- Added stereo split (left device plays the left channel, right device the right channel, center of three plays both)\n- Fixed the split jacket being stretched sideways\n- Security improvements"
 }
