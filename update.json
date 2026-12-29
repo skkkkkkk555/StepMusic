@@ -1,10 +1,10 @@
 {
-  "version": "7.130",
-  "versionCode": 191,
-  "sha256": "cf825047308b77b7c4e873ffbce2f9120311790dbc868d744b3ff329454c79d2",
+  "version": "7.131",
+  "versionCode": 192,
+  "sha256": "ee9fb2febd3d6fc4fbc7736497fbfea7ffae45cf0eb4d5dffefbf608c396c566",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798514806,
-  "file": "music-191.apk.b64",
-  "notesJa": "古いAndroid（8.0〜9）でアプリが落ちる可能性があった問題を直しました。メモリの使い方を改善し、長時間使っても重くなりにくくしました。アプリのサイズも最適化で小さくなりました（約6.1MBから約4.2MB）。",
-  "notesEn": "Fixed a possible crash on older Android versions (8.0–9). Improved memory usage so the app stays lighter during long sessions. The app size is also smaller thanks to optimization (from about 6.1 MB to about 4.2 MB)."
+  "issuedAt": 1798533492,
+  "file": "music-192.apk.b64",
+  "notesJa": "歌詞モードで、歌い出すまでの空白に曲のタイトルを大きく表示するようになりました。タイトルの左上には作詞・作曲（データがない場合はアーティスト名）が小さく入ります。その後の間奏では、タイトルのみ／アーティスト名のみ／両方の表示が順に切り替わります。",
+  "notesEn": "In lyrics mode, the song title is now shown large during the intro before the singing starts, with the lyricist/composer credits (or the artist name if there are no credits) in small text at its upper left. During later interludes, the display cycles through title only, artist only, and both."
 }
