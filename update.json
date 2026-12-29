@@ -1,10 +1,10 @@
 {
-  "version": "7.128",
-  "versionCode": 189,
-  "sha256": "9ae7f78eb2fb8c8a8f026c857f8efff8a58ffc54e14231b30a29edf40cfc79ee",
+  "version": "7.129",
+  "versionCode": 190,
+  "sha256": "6ccd94e109d96b73680b65c0b2a6b95b9316b4687ae552fc52ac940751e281b7",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798504671,
-  "file": "music-189.apk.b64",
-  "notesJa": "歌詞を開いているのに画面が消えてしまう問題を直しました。省電力モード中や端末が熱いときでも、歌詞表示中は画面が消えなくなります。歌詞を閉じると通常の画面タイムアウトに戻ります。タイポ地図モードではアーティスト名を左下に表示し、歌詞と被らないようにしました。",
-  "notesEn": "Fixed the screen turning off while lyrics were open. The screen now stays on during lyrics display even in power-saving mode or when the device is hot. Closing lyrics restores the normal screen timeout. In Typo Map mode, the artist name now appears at the bottom left so it no longer overlaps the lyrics."
+  "issuedAt": 1798510801,
+  "file": "music-190.apk.b64",
+  "notesJa": "タイポ地図モードでアーティスト名が画面の端に寄りすぎて操作盤に隠れていた問題を直しました。左下の見える位置に表示されます。タイポ地図モードではアーティスト名を表示するときに背景を暗くしなくなりました。開発側では、プロジェクトをAndroid Studio形式（Gradle）に移行しました。",
+  "notesEn": "Fixed the artist name in Typo Map mode sitting too close to the screen edge and being hidden behind the controls. It now appears fully visible at the bottom left. In Typo Map mode, the background no longer darkens when the artist name is shown. On the development side, the project has moved to the Android Studio (Gradle) format."
 }
