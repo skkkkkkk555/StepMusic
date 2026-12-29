@@ -1,10 +1,10 @@
 {
-  "version": "7.126",
-  "versionCode": 187,
-  "sha256": "985b63ad647f09cbb378842ec689a7175e7d8eba8d0e859156920398505777e6",
+  "version": "7.127",
+  "versionCode": 188,
+  "sha256": "fb3ca304c0de9bca59753b243e640bd8e62a40b655974fb07ba907b701a16a06",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798459577,
-  "file": "music-187.apk.b64",
-  "notesJa": "ジャケットの色に応じて再生画面の文字と操作ボタンの色を切り替え、明るいジャケットでも読みやすくしました。",
-  "notesEn": "Player text and controls now switch colour based on the jacket, staying readable on bright artwork."
+  "issuedAt": 1798502888,
+  "file": "music-188.apk.b64",
+  "notesJa": "歌詞表示を大幅に改善しました。空間モードは文字の大きさに4つの階級を持たせ、カメラが歌い出しに合わせて移動して静止するようになりました。指でドラッグ・ピンチして見回せ、タップした位置へ再生位置を移せます。タイポ地図の残像、MVモードの余分な計器表示、四角モードの切り落とし、通常モードのぼかし方も直しました。",
+  "notesEn": "Lyrics display has been greatly improved. Spatial mode now uses four type sizes, and the camera moves in time with the singing and settles still. You can drag and pinch to look around, and tap to seek to that position. Also fixed afterimages in Typo Map mode, extra gauge overlays in MV mode, clipping in Square mode, and blurring in Normal mode."
 }
