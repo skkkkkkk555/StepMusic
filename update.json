@@ -1,10 +1,10 @@
 {
-  "version": "7.131",
-  "versionCode": 192,
-  "sha256": "ee9fb2febd3d6fc4fbc7736497fbfea7ffae45cf0eb4d5dffefbf608c396c566",
+  "version": "7.132",
+  "versionCode": 193,
+  "sha256": "d5aec09969bcf68b875ae4c8391a3d90108188472c4650aa6beea627b329b11a",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798533492,
-  "file": "music-192.apk.b64",
-  "notesJa": "歌詞モードで、歌い出すまでの空白に曲のタイトルを大きく表示するようになりました。タイトルの左上には作詞・作曲（データがない場合はアーティスト名）が小さく入ります。その後の間奏では、タイトルのみ／アーティスト名のみ／両方の表示が順に切り替わります。",
-  "notesEn": "In lyrics mode, the song title is now shown large during the intro before the singing starts, with the lyricist/composer credits (or the artist name if there are no credits) in small text at its upper left. During later interludes, the display cycles through title only, artist only, and both."
+  "issuedAt": 1798535006,
+  "file": "music-193.apk.b64",
+  "notesJa": "空間歌詞モードで、歌詞が進まず止まって見える問題と、文字が画面の端で途切れる問題を直しました。行の中でも言葉ごとに進み、カメラが滑らかに追いかけるようになり、現在の言葉は余白を残して画面内に収まります。あわせて、無駄な再描画を減らして動作を軽くしました。",
+  "notesEn": "Fixed spatial lyrics mode appearing frozen and text being cut off at the screen edge. Lyrics now advance word by word within a line, the camera follows smoothly, and the current words fit inside the screen with margins. Also reduced unnecessary redraws for smoother performance."
 }
