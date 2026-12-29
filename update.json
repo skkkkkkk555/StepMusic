@@ -1,10 +1,10 @@
 {
-  "version": "7.127",
-  "versionCode": 188,
-  "sha256": "fb3ca304c0de9bca59753b243e640bd8e62a40b655974fb07ba907b701a16a06",
+  "version": "7.128",
+  "versionCode": 189,
+  "sha256": "9ae7f78eb2fb8c8a8f026c857f8efff8a58ffc54e14231b30a29edf40cfc79ee",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798502888,
-  "file": "music-188.apk.b64",
-  "notesJa": "歌詞表示を大幅に改善しました。空間モードは文字の大きさに4つの階級を持たせ、カメラが歌い出しに合わせて移動して静止するようになりました。指でドラッグ・ピンチして見回せ、タップした位置へ再生位置を移せます。タイポ地図の残像、MVモードの余分な計器表示、四角モードの切り落とし、通常モードのぼかし方も直しました。",
-  "notesEn": "Lyrics display has been greatly improved. Spatial mode now uses four type sizes, and the camera moves in time with the singing and settles still. You can drag and pinch to look around, and tap to seek to that position. Also fixed afterimages in Typo Map mode, extra gauge overlays in MV mode, clipping in Square mode, and blurring in Normal mode."
+  "issuedAt": 1798504671,
+  "file": "music-189.apk.b64",
+  "notesJa": "歌詞を開いているのに画面が消えてしまう問題を直しました。省電力モード中や端末が熱いときでも、歌詞表示中は画面が消えなくなります。歌詞を閉じると通常の画面タイムアウトに戻ります。タイポ地図モードではアーティスト名を左下に表示し、歌詞と被らないようにしました。",
+  "notesEn": "Fixed the screen turning off while lyrics were open. The screen now stays on during lyrics display even in power-saving mode or when the device is hot. Closing lyrics restores the normal screen timeout. In Typo Map mode, the artist name now appears at the bottom left so it no longer overlaps the lyrics."
 }
