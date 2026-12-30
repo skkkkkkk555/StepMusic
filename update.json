@@ -1,10 +1,10 @@
 {
-  "version": "7.132",
-  "versionCode": 193,
-  "sha256": "d5aec09969bcf68b875ae4c8391a3d90108188472c4650aa6beea627b329b11a",
+  "version": "7.133",
+  "versionCode": 194,
+  "sha256": "0b6db86730114ebcb01800816297dc4bebd572ad5af93208236b448155d4bacc",
   "signerSha256": "e93babb5e654424f4ba0142a859b18baa4e45aa4eb3d4b2d87b0637725257217",
-  "issuedAt": 1798535006,
-  "file": "music-193.apk.b64",
-  "notesJa": "空間歌詞モードで、歌詞が進まず止まって見える問題と、文字が画面の端で途切れる問題を直しました。行の中でも言葉ごとに進み、カメラが滑らかに追いかけるようになり、現在の言葉は余白を残して画面内に収まります。あわせて、無駄な再描画を減らして動作を軽くしました。",
-  "notesEn": "Fixed spatial lyrics mode appearing frozen and text being cut off at the screen edge. Lyrics now advance word by word within a line, the camera follows smoothly, and the current words fit inside the screen with margins. Also reduced unnecessary redraws for smoother performance."
+  "issuedAt": 1798590775,
+  "file": "music-194.apk.b64",
+  "notesJa": "通常歌詞モードで、長い歌詞の行が画面の右端で切れる問題を直しました。現在行の拡大分を見込んで折り返すようになり、長い行も余白を残して画面内に収まります。あわせてMVモードと四角モードでも、長い主役や行が端で切れないよう直しました。",
+  "notesEn": "Fixed long lyric lines being cut off at the right edge in normal lyrics mode. Lines now wrap with the current-line enlargement taken into account, so long lines fit inside the screen with margins. Also fixed long main words and lines being clipped at the edge in MV and box modes."
 }
